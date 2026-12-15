@@ -30,7 +30,7 @@ Intertidal_Invertebrates -> * c=1.0
 Small_Foraged_Fish -> * c=1.0
 Pelagic_Birds -> * c=0.04621
 Intertidal_Birds -> * c=1.0
-Seals -> * c=0.204425
+Seals -> * c=0.2084075
 Wild_Horses -> * c=1.0
 
 # Trophic Transfers and Fecal Deposition (donor-controlled rates, %/d)
@@ -39,7 +39,7 @@ Marine_Zooplankton -> Pelagic_Birds c=0.00000000002541
 Marine_Zooplankton -> Intertidal_Birds c=0.000000000009444
 Small_Foraged_Fish -> Pelagic_Birds c=0.00008456
 Small_Foraged_Fish -> Seals c=0.0603466
-Seals -> Terrestrial_Vegetation c=0.007965
+Seals -> Terrestrial_Vegetation c=0.0039825
 Terrestrial_Vegetation -> Wild_Horses c=0.0015125
 Terrestrial_Vegetation -> Intertidal_Invertebrates c=0.000221962
 Intertidal_Invertebrates -> Intertidal_Birds c=0.00000009626
